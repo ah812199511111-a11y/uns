@@ -2,10 +2,10 @@
    Every cache name carries this app's prefix, and activation removes
    only caches with that prefix, so other apps on the account keep theirs. */
 const P = 'uns-';
-const V = 'uns-app-v2';
+const V = 'uns-app-v3';
 const MEDIA = 'uns-media-v1';
 const FONTS = 'uns-fonts-v1';
-const CORE = ['./', 'index.html', 'app.js', 'quran.json', 'app.css', 'brand.css', 'brand.config.js', 'brand.js', 'voice.js', 'fonts/aref-400.woff2', 'fonts/aref-700.woff2', 'fonts/amiri-400.woff2', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-180.png', 'icon-maskable-192.png', 'icon-maskable-512.png', 'art/quran.webp', 'art/beads.webp', 'art/prayer.webp', 'art/sun.webp', 'art/moon.webp', 'art/sleep.webp', 'art/dawn.webp', 'art/bath.webp', 'art/wudu.webp', 'art/mosque.webp', 'art/home.webp', 'art/meal.webp'];
+const CORE = ['./', 'index.html', 'app.js', 'quran.json', 'app.css', 'brand.css', 'brand.config.js', 'brand.js', 'voice.js', 'fonts/aref-400.woff2', 'fonts/aref-700.woff2', 'fonts/amiri-400.woff2', 'fonts/amiri-700.woff2', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-180.png', 'icon-maskable-192.png', 'icon-maskable-512.png', 'art/quran.webp', 'art/beads.webp', 'art/prayer.webp', 'art/sun.webp', 'art/moon.webp', 'art/sleep.webp', 'art/dawn.webp', 'art/bath.webp', 'art/wudu.webp', 'art/mosque.webp', 'art/home.webp', 'art/meal.webp'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(
