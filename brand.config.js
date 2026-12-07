@@ -15,7 +15,7 @@
     slug: 'uns',
     /* exactly as dictated - never reworded, never reordered */
     dedication: [
-      'على روح المرحوم',
+      'صدقة جارية على روح المرحوم بإذن ربه',
       'محمود سليمان'
     ],
     description: 'المصحف والأذكار ومواقيت الصلاة',
