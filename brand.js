@@ -91,7 +91,7 @@
     if (sp) {
       var w = sp.querySelector('.zad-mark-wrap');
       if (w && !w.querySelector('.ath-med')) {
-        w.innerHTML = '<div class="ath-med">' + medallion() + '<div class="ath-nmwrap"><b class="ath-nm">' + NAME + '</b></div></div>';
+        w.innerHTML = '<div class="uns-mark"><b class="uns-word">' + (C.word || NAME) + '</b><span class="uns-lat">' + LAT + '</span><i class="uns-rule"></i></div>';
         w.style.width = '212px'; w.style.height = 'auto'; w.style.display = 'block';
       }
       var sub = sp.querySelector('.zad-splash-sub');

@@ -10,6 +10,8 @@
   return {
     name: 'أُنْس',
     latin: 'UNS',
+    /* the wordmark as it appears on the icon and the splash */
+    word: 'أنس',
     slug: 'uns',
     /* exactly as dictated - never reworded, never reordered */
     dedication: [

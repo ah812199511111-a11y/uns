@@ -129,3 +129,9 @@ html[data-ath="2"] .zh-banner,html[data-ath="3"] .zh-banner{color:#10202c!import
 html[data-ath="2"] .zh-banner b,html[data-ath="2"] .zh-banner span,html[data-ath="3"] .zh-banner b,html[data-ath="3"] .zh-banner span{color:#10202c!important}
 html[data-ath="2"] .zh-banner *,html[data-ath="3"] .zh-banner *{color:#10202c!important}
 html[data-ath="2"] .zh-banner i,html[data-ath="3"] .zh-banner i{background:rgba(16,32,44,.10)!important}
+
+/* ---------- أُنْس splash mark: the wordmark itself, as on the icon ---------- */
+.uns-mark{display:flex;flex-direction:column;align-items:center;gap:10px}
+.uns-mark .uns-word{font-family:'Amiri',serif;font-weight:700;font-size:84px;line-height:1;color:#ffd84a;letter-spacing:0}
+.uns-mark .uns-lat{font-family:Georgia,'DejaVu Serif',serif;font-size:15px;letter-spacing:9px;color:#a8863c;opacity:.95}
+.uns-mark .uns-rule{display:block;width:96px;height:1px;background:#a8863c;opacity:.55}
