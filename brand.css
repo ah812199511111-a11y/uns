@@ -138,3 +138,7 @@ html[data-ath="2"] .zh-banner i,html[data-ath="3"] .zh-banner i{background:rgba(
 /* a photo tile keeps a filled circle while its webp is still decoding,
    so the home grid never shows an empty white circle on first open */
 html[data-ath] .zh-ic img{background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 78%,#000),color-mix(in srgb,var(--accent) 52%,#000))}
+
+/* the bundle paints its own wordmark first: keep the splash and the header hidden
+   until brand() has swapped it, so the old name never reaches the screen */
+html:not(.brand-ready) .zad-splash,html:not(.brand-ready) .zad-top{visibility:hidden}

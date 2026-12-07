@@ -2,7 +2,7 @@
    Every cache name carries this app's prefix, and activation removes
    only caches with that prefix, so other apps on the account keep theirs. */
 const P = 'uns-';
-const V = 'uns-app-v7';
+const V = 'uns-app-v8';
 const MEDIA = 'uns-media-v1';
 const FONTS = 'uns-fonts-v1';
 const CORE = ['./', 'index.html', 'app.js', 'quran.json', 'app.css', 'brand.css', 'brand.config.js', 'brand.js', 'voice.js', 'fonts/aref-400.woff2', 'fonts/aref-700.woff2', 'fonts/amiri-400.woff2', 'fonts/amiri-700.woff2', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-180.png', 'icon-maskable-192.png', 'icon-maskable-512.png', 'art/quran.webp', 'art/beads.webp', 'art/prayer.webp', 'art/sun.webp', 'art/moon.webp', 'art/sleep.webp', 'art/dawn.webp', 'art/bath.webp', 'art/wudu.webp', 'art/mosque.webp', 'art/home.webp', 'art/meal.webp'];
